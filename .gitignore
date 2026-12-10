@@ -1,0 +1,84 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Rust
+/target/
+**/*.rs.bk
+*.pdb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Debug files
+*debug*.txt
+
+# Generated artifact from collect_rust_code.py
+rust_code_collection.txt
+
+# CSV files
+*.csv
+
+# Runtime journals (hedge lifecycle, unresolved exposure)
+data/
+
+# Environment and Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip
+*.tar.gz
+*.tar
+*.rar
+
+# Docker
+docker-compose.override.yml
+
+# Temporary files
+NUL
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Documentation (except main README)
+*.md
+!README.md
+
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+dist/
+build/
+coverage/
+
+# Claude settings
+.claude/settings.local.json
+dashboard_js/.claude/settings.local.json
+standalone-utils/.claude/settings.local.json
